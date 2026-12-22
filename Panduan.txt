@@ -1,0 +1,21 @@
+PEMBARUAN GOOGLE SHEETS
+Gunakan spreadsheet Google Sheets dengan keempat lembar template. Salin tautan Bagikan ke menu Perbarui dari Google Sheets lalu klik Perbarui data. Klik kembali setiap kali ingin mengambil versi terbaru. Filter diatur ulang setelah impor.
+Akses langsung memerlukan internet, izin baca tanpa login, dan izin browser untuk unduhan lintas situs. Jangan membuka akses dokumen rahasia. Untuk dokumen privat atau jika akses gagal, gunakan File > Download > Microsoft Excel dan Buka Excel.
+
+KATEGORI
+Excel • Pilih AO atau AI pada B2:B1000 lalu pilih kategori di C pada baris yang sama. Daftar mengikuti Panduan C2:C7 atau C8:C15. Jika Jenis diganti, pilih ulang kategori lama yang ditandai merah. Dashboard melewati pasangan yang tidak cocok.
+Google Sheets • Jika dropdown Excel hilang setelah konversi, buka spreadsheet dalam format Google Sheets. Di Ekstensi > Apps Script, tambahkan isi Kategori.gs, simpan dan jalankan siapkanKategori sekali. Beri izin jika diminta. Jika sudah ada onEdit, gabungkan pemanggilan agar tidak bentrok. Skrip mengatur ulang validasi kolom C tanpa menghapus isi. Pilih ulang kategori setelah mengganti Jenis. Jalankan kembali siapkanKategori setelah mengubah daftar Panduan.
+
+UP3 Jayapura • Usulan AO dan AI 2027
+
+Ekstrak ZIP dan buka Dashboard-2027.html di Chrome atau Edge. Pilih contoh interaktif untuk mencoba data fiktif senilai Rp31 juta.
+
+1. Salin Template-Usulan-2027.xlsx. Pertahankan nama lembar serta posisi kolom.
+2. Isi Harga Satuan mulai baris 2. Gunakan ID unik, uraian, satuan dan harga MDU, ACC serta jasa dalam rupiah bulat. Isi 0 jika tidak digunakan.
+3. Pada Usulan isi tahun 2027, jenis AO atau AI, kategori sesuai Panduan dan kode dari Katalog AO khusus AO. Lengkapi unit, prioritas P1/P2/P3, pekerjaan, lokasi dan justifikasi. PRK opsional.
+4. Isi volume positif, satuan dan ID Harga yang cocok. Gunakan angka untuk volume dan harga. Simpan lalu pilih Buka Excel. Ulangi setelah mengubah file.
+5. Periksa catatan. Baris tanpa rincian C–M diabaikan. Baris yang dilewati tidak masuk total. Peringatan kode AO tidak mengurangi total.
+6. Gunakan filter dan unduh rincian untuk menyimpan hasil. Total dihitung dari volume dikali jumlah tiga komponen harga. Tampilan dibulatkan ke rupiah terdekat.
+
+Pemrosesan lokal tanpa internet. File hasil ekspor adalah laporan, bukan template impor.
+Acuan paket adalah salinan Google Drive bernama Template-Usulan-2027.xlsx dengan empat lembar.
