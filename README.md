@@ -21,3 +21,5 @@ Menu **Perbarui dari Google Sheets** mengambil XLSX langsung dari Google tanpa l
 Jalankan `python -m http.server 8000` di folder hasil ekstraksi, lalu buka http://localhost:8000/ . Tombol contoh memuat Contoh-Simulasi.xlsx melalui HTTP. Jangan mengganti file contoh di repositori dengan data nyata.
 
 Antarmuka berada di index.html dan style.css. Logika impor, filter serta ekspor berada di app.js. Pembaca Excel menggunakan SheetJS CE 0.20.3 dengan lisensi Apache 2.0 di LICENSE-SheetJS.txt.
+
+Logo PLN dari https://commons.wikimedia.org/wiki/File:Logo_PLN.svg . Logo kiri memakai distribusi.png.
